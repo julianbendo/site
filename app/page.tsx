@@ -7,21 +7,227 @@ import { InvitationViewer } from "@/components/invitation-viewer"
 
 // Guest list for URL parameter validation
 const GUEST_LIST = [
-  "Elizabeth",
-  "Luna",
-  "Emma",
-  "Shaun",
-  "Antonio",
-  "Catherine",
-  "Adrian",
-  "Julian",
-  "Emanuele",
-  "Niccolò",
-  "Chiara",
-  "Giorgio",
-  "Hiromi",
-  "Silvia",
-  "Maya",
+  "elizabeth",
+  "Elizabeth Bozzardi-Jones",
+
+  "julian",
+  "Julian Bozzardi",
+
+  "jessica",
+  "Jessica Lloyd-Jones",
+
+  "tim",
+  "Tim Brooker",
+
+  "david",
+  "David Lloyd-Jones",
+
+  "jeanie",
+  "Jeanie Lloyd-Jones",
+
+  "maya",
+  "Maya Kember",
+
+  "tanya",
+  "Tanya Ferreira",
+
+  "paulo",
+  "Paulo Rodrigues",
+
+  "victor",
+  "Victor Ferreira",
+
+  "louisa",
+  "Louisa Ferreira",
+
+  "katie",
+  "Katie Gibbs",
+
+  "paul",
+  "Paul Belton",
+
+  "sienna",
+  "Sienna Gibbs",
+
+  "emma",
+  "Emma Evans",
+
+  "emma lowrey",
+  "Emma Lowrey",
+
+  "shaun",
+  "Shaun Brachman",
+
+  "gage",
+  "Gage Pendergast",
+
+  "leah",
+  "Leah Fraser",
+
+  "kathleen",
+  "Kathleen Davis",
+
+  "sean",
+  "Sean Davis",
+
+  "sophie",
+  "Sophie Weiss",
+
+  "rebecca",
+  "Rebecca Ross",
+
+  "raymond",
+  "Raymond Agholor",
+
+  "hayley",
+  "Hayley Anne-Buck",
+
+  "mark",
+  "Mark Rouse",
+
+  "alaaeldeen",
+  "Alaaeldeen Ali",
+
+  "clarisse",
+  "Clarisse Tenchavez-Ali",
+
+  "lawrence",
+  "Lawrence Cooper",
+
+  "paris",
+  "Paris Adams",
+
+  "giorgio",
+  "Giorgio Santaniello",
+
+  "hiromi",
+  "Hiromi Santaniello",
+
+  "niccolo",
+  "Niccolo D`Antoni",
+
+  "chiara",
+  "Chiara Rossi",
+
+  "adrian",
+  "Adrian Bozzardi",
+
+  "luc",
+  "Luc Valet",
+
+  "charlotte",
+  "Charlotte Chauvet",
+
+  "arnold",
+  "Arnold Muller",
+
+  "steven",
+  "Steven Ferreira",
+
+  "gemma",
+  "Gemma Gilbert",
+
+  "edson",
+  "Edson",
+
+  "pat",
+  "Pat Lowrey",
+
+  "debbie",
+  "Debbie Lowrey",
+
+  "patrick",
+  "Patrick Lowrey",
+
+  "alison",
+  "Alison Smith",
+
+  "caryl",
+  "Caryl Lowrey",
+
+  "ciara",
+  "Ciara Lowrey",
+
+  "freddie",
+  "Freddie Ashdown",
+
+  "bernie",
+  "Bernie Richards",
+
+  "ashley",
+  "Ashley Richards",
+
+  "melissa",
+  "Melissa Hart",
+
+  "james",
+  "James Hart",
+
+  "elayne",
+  "Elayne Feerick",
+
+  "ronnie",
+  "Ronnie Feerick",
+
+  "dj",
+  "DJ Feerick",
+
+  "alanna",
+  "Alanna Feerick",
+
+  "allison",
+  "Allison Crome",
+
+  "sophie boarer",
+  "Sophie Boarer",
+
+  "dan",
+  "Dan Boarer",
+
+  "luna",
+  "Luna Karimine Bozzardi-Jones",
+
+  "emily",
+  "Emily Ferreira Rodrigues",
+
+  "aiden",
+  "Aiden Ferreira Rodrigues",
+
+  "alex",
+  "Alex Ferreira Rodrigues",
+
+  "ryan",
+  "Ryan Ferreira Rodrigues",
+
+  "zakaria",
+  "Zakaria Tenchavez-Ali",
+
+  "noah",
+  "Noah Ross",
+
+  "luena",
+  "Luena Lurdes",
+
+  "luiza",
+  "Luiza Lurdes",
+
+  "maria",
+  "Maria Lurdes",
+
+  "luzia",
+  "Luzia Lurdes",
+
+  "fae",
+  "Fae Crome",
+
+  "amelie",
+  "Amelie Boarer",
+
+  "penny",
+  "Penny Boarer",
+
+  "keeley",
+  "Keeley Hart",
 ]
 
 function normalizeName(name: string): string {
